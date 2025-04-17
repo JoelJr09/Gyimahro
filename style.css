@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    outline: none;
+    text-decoration: none;
+    color: #000;
+}
+
+body {
+    background-color: wheat;
+    font-size: 1rem; /* Base mais estável */
+    /*max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;*/
+
+}
+
+/* ---------- TITULO ---------- */
+.titulo {
+    font-size: 8vw; /* Proporcional à largura da tela */
+    text-align: center;
+    color: rgb(95, 152, 244);
+    text-shadow:
+        0.5vw 0.2vw 0 rgb(12, 12, 89),
+        -0.2vw -0.2vw 0 rgb(12, 12, 89),
+        0.5vw -0.2vw 0 rgb(12, 12, 89),
+        -0.2vw 0.2vw 0 rgb(12, 12, 89),
+        0.1vw 0.1vw 0 rgb(12, 12, 89),
+        -0.1vw -0.1vw 0 rgb(12, 12, 89),
+        0.1vw -0.1vw 0 rgb(12, 12, 89),
+        -0.1vw 0.1vw 0 rgb(12, 12, 89);
+}
+
+/* ---------- LINHA DE CATEGORIAS ---------- */
+.linha {
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.scarpeCalcio,
+.abbigliamento,
+.accessori,
+.scarpe,
+.giacche {
+    cursor: pointer;
+}
+
+/* ---------- FOTOS ---------- */
+
+.fotosPag1{
+    margin-top: 4% ;
+    width: 15rem;
+    height: 12rem;
+    max-width: 150px;
+    margin-left: 20%;
+    
+
+}
+.fotosPagScarpe {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 1.5vh;
+}
+
+/* ---------- RODAPÉ ---------- */
+.final {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: white;
+    margin-top: 5vh;
+    padding: 1rem 0;
+}
+
+.final img {
+    height: 4vh;
+    width: auto;
+}
+
+/* ---------- SCARPE HTML ---------- */
+.fotosAirJordan,
+.fotosAccessori,
+.fotosDivisa {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.acquisita {
+    font-size: 1rem;
+    background-color: white;
+    width: 90%;
+    max-width: 300px;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* ---------- MEDIA QUERIES ---------- */
+@media (max-width: 768px) {
+    .titulo {
+        font-size: 10vw;
+    }
+
+    .linha {
+        font-size: 1rem;
+        padding: 0.5rem;
+    }
+
+    .acquisita {
+        font-size: 0.9rem;
+        width: 95%;
+    }
+
+    .final img {
+        height: 3vh;
+    }
+}

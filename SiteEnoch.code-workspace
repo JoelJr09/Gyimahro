@@ -1,0 +1,7 @@
+cd "C:\Users\Joeljr\Documents\SiteEnoch"  
+git init
+git add .
+git commit -m "Primeiro commit do site Gyimahro-Store"
+git branch -M main
+git remote add origin https://github.com/Joeljr09/Gyimahro-Store.git
+git push -u origin main
