@@ -7,16 +7,16 @@
     text-decoration: none;
     color: #000;
 }
-body.fundo-especial{
+.imagem-cheia {
     width: 100%;
-    height: auto; /* ou auto, dependendo do efeito desejado */
-    overflow: hidden; 
-}
+    height: 100vh;
+    overflow: hidden;
+  }
 .imagem-cheia img {
     width: 100%;
     height: auto;
-    object-fit: cover; /* cobre tudo sem distorcer */
-    display: block; /* remove espaços extras abaixo da imagem */
+    object-fit: cover;
+    display: block;
 }
 
 
@@ -154,4 +154,13 @@ body {
     .final img {
         height: 3vh;
     }
+    .imagem-cheia {
+        height: auto;
+      }
+    
+      .imagem-cheia img {
+        object-fit: contain;
+        width: 100vw;
+        height: auto;
+      }
 }
