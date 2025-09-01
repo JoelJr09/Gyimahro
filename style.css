@@ -11,6 +11,7 @@
     width: 100%;
     height: 100vh;
     overflow: hidden;
+    position: relative;
   }
 .imagem-cheia img {
     width: 100%;
@@ -63,6 +64,9 @@ body {
     
 
 }
+.num {
+  
+}
 
 .scarpeCalcio,
 .abbigliamento,
@@ -84,7 +88,7 @@ body {
 /* ---------- FOTOS ---------- */
 
 
-.fotosPagScarpe {
+/*.fotosPagScarpe {
     width: 100%;
     max-width: 300px;
     height: 300px;
@@ -92,7 +96,7 @@ body {
     display: block;
     margin: 0 auto;
     border-radius: 1.5vh;
-}
+}*/
 
 /* ---------- RODAPÉ ---------- */
 .final {
@@ -100,6 +104,7 @@ body {
     left: 10px;
     background: transparent;
     color: black;
+    gap: 1rem;
     
 }
 
@@ -109,6 +114,75 @@ body {
 }
 
 /* ---------- SCARPE HTML ---------- */
+.container-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px; /* espaço entre os containers */
+    margin-top: 20px;
+  }
+  
+  .container-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas no desktop */
+    column-gap: 160px;
+    row-gap: 15rem;
+    max-width: 500px;
+    height: 500px;
+    width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .item {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .item a {
+    text-decoration: none;
+    color: inherit;
+    width: 100%;
+    height: 100%;
+  }
+  
+.item-container {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 200px; /* 🔥 altura fixa para todos ficarem iguais */
+    padding: 10px;
+  }
+  .imagem-grid {
+    width: 80%;
+    height: 120px; /* 🔥 altura fixa */
+    object-fit: cover; /* 🔥 adapta sem distorcer */
+    border-radius: 10px;
+  }
+  .tenis {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    display: block;
+  }
+  
+  .item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+
 .fotosAirJordan,
 .fotosAccessori,
 .fotosDivisa {
@@ -134,19 +208,122 @@ body {
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+.fotosNike,
+.fotosOffWhite,
+.fotosLv,
+.fotosAleMCQ,
+.fotosNB,
+.fotosGoldenGoose,
+.fotosBalenciaga,
+.fotosAdidas,
+.fotosBorse,
+.fotosCinture,
+.fotosOrologi,
+.fotosCappelli,
+.fotosOcchiali,
+.fotosUGG,
+.fotosAsics,
+.fotosCalcio,
+.fotosGioielli {
+  width: 100%;
+  max-width: 320px;
+  margin: 1rem auto;
+  padding: 1rem;
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fotosNike:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.fotosPagScarpe,
+.fotosPagBorse,
+.fotosPagCinture,
+.fotosPagOrologi,
+.fotosPagCappelli,
+.fotosPagOcchiali,
+.fotosPagAsics,
+.fotosPagGioielli {
+  width: 100%;
+  height: auto;
+  border-radius: 0.8rem;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fotosPagScarpe:hover,
+.fotosPagBorse:hover,
+.fotosPagCinture:hover,
+.fotosPagOrologi:hover,
+.fotosPagCappelli:hover,
+.fotosPagOcchiali:hover,
+.fotosPagAsics:hover,
+.fotosPagGioielli {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.acquisita {
+  margin-top: 0.8rem;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  background-color: #f0f0f0;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  animation: pulse 2s infinite;
+}
+
+.acquisita:hover {
+  background-color: #dce7f5;
+  text-decoration: underline;
+}
+
+.acquisita a {
+  color: #000;
+  text-decoration: none;
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+/* Responsivo para celulares */
+@media (max-width: 768px) {
+  .fotosNike {
+    max-width: 90%;
+  }
+
+  .acquisita {
+    font-size: 0.95rem;
+  }
+}
+
 
 /* ---------- MEDIA QUERIES ---------- */
 @media (max-width: 768px) {
-    .titulo {
-        font-size: 10vw;
-    }
 
     .linha {
-        font-size: 1rem;
-        padding: 0.5rem;
+        flex-direction: row;
+        align-items: center;
+        gap: 0.2rem;
+        font-size: 0.9rem;
+        border-radius: 2%;
     }
 
-    .acquisita {
+    .acquisita,
+    .tenis {
         font-size: 0.9rem;
         width: 95%;
     }
@@ -163,4 +340,15 @@ body {
         width: 100vw;
         height: auto;
       }
+.scarpeCalcio,
+.abbigliamento,
+.accessori,
+.scarpe,
+.giacche {
+    background-color: white;
 }
+      
+}
+.container-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
